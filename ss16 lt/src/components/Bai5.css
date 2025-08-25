@@ -1,0 +1,50 @@
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+::placeholder {
+  color: red;
+}
+.title{
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+input{
+  width: 300px;
+  height: 30px;
+  margin-bottom: 10px;
+ border-radius: 5px;
+  border: 1px solid aquamarine;
+  background-color: #00FFFF;
+
+}
+.divBtn{
+    display: flex;
+    justify-content: space-between;
+}
+.btnSubmit{
+  width: 50px;
+  height: 30px;
+  background-color: #1976D2;
+  color:white;
+  border-radius: 5px;
+  border: none;
+}
+.btnDelete{
+  width: 100px;
+  height: 30px;
+  background-color: #1976D2;
+  color:white;
+  border-radius: 5px;
+  border: none;
+}
+.check{
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
